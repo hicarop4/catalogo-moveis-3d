@@ -1,0 +1,513 @@
+{
+  "id": "guarda-roupa-correr",
+  "nome": "Guarda-roupa de correr",
+  "titulo_fundo": "De correr",
+  "categoria": "Guarda-roupas",
+  "ordem": 4,
+  "descricao": "Duas portas em trilhos paralelos. Não precisa de espaço livre à frente para abrir.",
+  "modelo": "modelos/guarda-roupa-correr.glb",
+  "dimensoes": {
+    "largura": 1.8,
+    "altura": 2.2,
+    "profundidade": 0.65
+  },
+  "medidas": [
+    {
+      "nome": "Largura",
+      "valor": 1800,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Altura",
+      "valor": 2200,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Profundidade",
+      "valor": 650,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Espessura da chapa",
+      "valor": 18,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Espessura do fundo",
+      "valor": 6,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Altura do rodapé",
+      "valor": 80,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Folga entre frentes",
+      "valor": 3,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Transpasse das portas",
+      "valor": 50,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Gavetas",
+      "valor": 3,
+      "unidade": "",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Altura da gaveta",
+      "valor": 180,
+      "unidade": "mm",
+      "origem": "estimativa"
+    }
+  ],
+  "camera": {
+    "azimute": [
+      -75,
+      75
+    ],
+    "polar": [
+      35,
+      90
+    ]
+  },
+  "pecas": [
+    {
+      "no": "porta_esq",
+      "nome": "Porta esquerda",
+      "movimento": "deslizar",
+      "eixo": [
+        1,
+        0,
+        0
+      ],
+      "limites": {
+        "fechado": 0,
+        "aberto": 0.854
+      },
+      "duracao": 1.3,
+      "fecha_ao_abrir": [
+        "porta_dir"
+      ]
+    },
+    {
+      "no": "porta_dir",
+      "nome": "Porta direita",
+      "movimento": "deslizar",
+      "eixo": [
+        1,
+        0,
+        0
+      ],
+      "limites": {
+        "fechado": 0,
+        "aberto": -0.854
+      },
+      "duracao": 1.3,
+      "fecha_ao_abrir": [
+        "porta_esq"
+      ]
+    },
+    {
+      "no": "gaveta_01",
+      "nome": "Gaveta 1",
+      "movimento": "deslizar",
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "limites": {
+        "fechado": 0,
+        "aberto": 0.424
+      },
+      "duracao": 0.8,
+      "requer": [
+        "porta_esq"
+      ]
+    },
+    {
+      "no": "gaveta_02",
+      "nome": "Gaveta 2",
+      "movimento": "deslizar",
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "limites": {
+        "fechado": 0,
+        "aberto": 0.424
+      },
+      "duracao": 0.8,
+      "requer": [
+        "porta_esq"
+      ]
+    },
+    {
+      "no": "gaveta_03",
+      "nome": "Gaveta 3",
+      "movimento": "deslizar",
+      "eixo": [
+        0,
+        0,
+        1
+      ],
+      "limites": {
+        "fechado": 0,
+        "aberto": 0.424
+      },
+      "duracao": 0.8,
+      "requer": [
+        "porta_esq"
+      ]
+    }
+  ],
+  "desmontagem": [
+    {
+      "no": "lateral_esq",
+      "desloca": [
+        -0.32,
+        0,
+        0
+      ],
+      "rotulo": "Lateral, 18 mm"
+    },
+    {
+      "no": "lateral_dir",
+      "desloca": [
+        0.32,
+        0,
+        0
+      ]
+    },
+    {
+      "no": "tampo",
+      "desloca": [
+        0,
+        0.28,
+        0
+      ],
+      "rotulo": "Tampo, 18 mm"
+    },
+    {
+      "no": "rodape",
+      "desloca": [
+        0,
+        0,
+        0.12
+      ]
+    },
+    {
+      "no": "fundo",
+      "desloca": [
+        0,
+        0,
+        -0.4
+      ],
+      "rotulo": "Fundo, 6 mm"
+    },
+    {
+      "no": "cabideiro",
+      "desloca": [
+        0,
+        0,
+        0
+      ],
+      "rotulo": "Cabideiro"
+    },
+    {
+      "no": "trilhos",
+      "desloca": [
+        0,
+        0,
+        0.2
+      ],
+      "rotulo": "Trilhos"
+    },
+    {
+      "no": "porta_esq",
+      "desloca": [
+        0,
+        0,
+        0.68
+      ]
+    },
+    {
+      "no": "porta_dir",
+      "desloca": [
+        0,
+        0,
+        0.9
+      ]
+    },
+    {
+      "no": "gaveta_01",
+      "desloca": [
+        0,
+        0,
+        0.35
+      ]
+    },
+    {
+      "no": "gaveta_02",
+      "desloca": [
+        0,
+        0,
+        0.35
+      ]
+    },
+    {
+      "no": "gaveta_03",
+      "desloca": [
+        0,
+        0,
+        0.35
+      ]
+    }
+  ],
+  "materiais": [
+    {
+      "id": "frentes",
+      "nome": "Portas",
+      "alvos": [
+        "mat_frente"
+      ],
+      "padrao": "nogueira",
+      "opcoes": [
+        {
+          "id": "nogueira",
+          "nome": "Nogueira",
+          "grupo": "Madeira",
+          "amostra": "#74503a",
+          "amostra_imagem": "materiais/nogueira.webp",
+          "tipo": "original"
+        },
+        {
+          "id": "carvalho",
+          "nome": "Carvalho",
+          "grupo": "Madeira",
+          "amostra": "#c4a171",
+          "amostra_imagem": "materiais/carvalho.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/carvalho.glb"
+        },
+        {
+          "id": "freijo",
+          "nome": "Freijó",
+          "grupo": "Madeira",
+          "amostra": "#a67a4c",
+          "amostra_imagem": "materiais/freijo.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/freijo.glb"
+        },
+        {
+          "id": "cinza",
+          "nome": "Carvalho cinza",
+          "grupo": "Madeira",
+          "amostra": "#a19b90",
+          "amostra_imagem": "materiais/cinza.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/cinza.glb"
+        },
+        {
+          "id": "laca-branco",
+          "nome": "Branco",
+          "grupo": "Laca fosca",
+          "amostra": "#eeeeea",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#eeeeea"
+        },
+        {
+          "id": "laca-areia",
+          "nome": "Areia",
+          "grupo": "Laca fosca",
+          "amostra": "#cbbfae",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#cbbfae"
+        },
+        {
+          "id": "laca-musgo",
+          "nome": "Musgo",
+          "grupo": "Laca fosca",
+          "amostra": "#5f6b4f",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#5f6b4f"
+        },
+        {
+          "id": "laca-petroleo",
+          "nome": "Petróleo",
+          "grupo": "Laca fosca",
+          "amostra": "#27474e",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#27474e"
+        },
+        {
+          "id": "laca-vinho",
+          "nome": "Vinho",
+          "grupo": "Laca fosca",
+          "amostra": "#6a2c3a",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#6a2c3a"
+        },
+        {
+          "id": "laca-grafite",
+          "nome": "Grafite",
+          "grupo": "Laca fosca",
+          "amostra": "#3b3d40",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#3b3d40"
+        }
+      ]
+    },
+    {
+      "id": "corpo",
+      "nome": "Estrutura",
+      "alvos": [
+        "mat_corpo"
+      ],
+      "padrao": "nogueira",
+      "opcoes": [
+        {
+          "id": "nogueira",
+          "nome": "Nogueira",
+          "grupo": "Madeira",
+          "amostra": "#74503a",
+          "amostra_imagem": "materiais/nogueira.webp",
+          "tipo": "original"
+        },
+        {
+          "id": "carvalho",
+          "nome": "Carvalho",
+          "grupo": "Madeira",
+          "amostra": "#c4a171",
+          "amostra_imagem": "materiais/carvalho.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/carvalho.glb"
+        },
+        {
+          "id": "freijo",
+          "nome": "Freijó",
+          "grupo": "Madeira",
+          "amostra": "#a67a4c",
+          "amostra_imagem": "materiais/freijo.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/freijo.glb"
+        },
+        {
+          "id": "cinza",
+          "nome": "Carvalho cinza",
+          "grupo": "Madeira",
+          "amostra": "#a19b90",
+          "amostra_imagem": "materiais/cinza.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/cinza.glb"
+        },
+        {
+          "id": "laca-branco",
+          "nome": "Branco",
+          "grupo": "Laca fosca",
+          "amostra": "#eeeeea",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#eeeeea"
+        },
+        {
+          "id": "laca-areia",
+          "nome": "Areia",
+          "grupo": "Laca fosca",
+          "amostra": "#cbbfae",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#cbbfae"
+        },
+        {
+          "id": "laca-musgo",
+          "nome": "Musgo",
+          "grupo": "Laca fosca",
+          "amostra": "#5f6b4f",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#5f6b4f"
+        },
+        {
+          "id": "laca-petroleo",
+          "nome": "Petróleo",
+          "grupo": "Laca fosca",
+          "amostra": "#27474e",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#27474e"
+        },
+        {
+          "id": "laca-vinho",
+          "nome": "Vinho",
+          "grupo": "Laca fosca",
+          "amostra": "#6a2c3a",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#6a2c3a"
+        },
+        {
+          "id": "laca-grafite",
+          "nome": "Grafite",
+          "grupo": "Laca fosca",
+          "amostra": "#3b3d40",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#3b3d40"
+        }
+      ]
+    },
+    {
+      "id": "metal",
+      "nome": "Metais",
+      "alvos": [
+        "mat_metal"
+      ],
+      "padrao": "metal-preto",
+      "opcoes": [
+        {
+          "id": "metal-preto",
+          "nome": "Preto",
+          "amostra": "#26272a",
+          "tipo": "original"
+        },
+        {
+          "id": "metal-escovado",
+          "nome": "Aço escovado",
+          "amostra": "#b9bcbe",
+          "tipo": "glb",
+          "arquivo": "materiais/metal.glb",
+          "cor": "#b9bcbe"
+        },
+        {
+          "id": "metal-latao",
+          "nome": "Latão",
+          "amostra": "#b9975b",
+          "tipo": "glb",
+          "arquivo": "materiais/metal.glb",
+          "cor": "#b9975b"
+        }
+      ]
+    }
+  ]
+}

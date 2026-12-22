@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Familjen Grotesk Variable', system-ui, sans-serif;
+  --color-papel: #f7f3ec;
+  --color-parede: #ece5d9;
+  --color-piso: #d3c5b2;
+  --color-linha: #d9cfc0;
+  --color-tinta: #2a211c;
+  --color-suave: #6a5b4e;
+  --color-folha: #2f4a3c;
+  --color-erro: #a3281f;
+}
+
+@layer base {
+  html { background: var(--color-papel); color: var(--color-tinta); }
+  body { min-height: 100svh; font-size: 1.0625rem; line-height: 1.5; }
+  button, label, a { -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled), label { cursor: pointer; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+}
+
+/* Parede do catálogo: todos os móveis dividem a mesma escala (--metro = 1 m). */
+.parede { --metro: clamp(7.6rem, min(15.5vw, 22svh), 14rem); overflow-x: clip; }
+.vao { background: linear-gradient(to top, var(--color-piso) 0 2.25rem, var(--color-parede) 2.25rem); }
+/* A sombra da imagem some aos poucos, em vez de acabar num corte reto. */
+.retrato img { mask-image: linear-gradient(to left, transparent, #000 calc(var(--metro) * 0.42)); }
+.vao .retrato { transition: translate 0.25s ease; }
+.vao:hover .retrato { translate: 0 -6px; }
+
+/* Configurador. --noite vai de 0% a 100% com o controle de luz. */
+.configurador { --texto: var(--color-tinta); --fundo: var(--color-papel); }
+.palco {
+  --claro: color-mix(in oklab, #fffdf8, #57402f var(--noite));
+  --meio: color-mix(in oklab, #ede5d8, #2b1f18 var(--noite));
+  --chao: color-mix(in oklab, #d8cab7, #1c1410 var(--noite));
+  background:
+    radial-gradient(58% 62% at 24% 26%, var(--claro), transparent),
+    linear-gradient(to bottom, var(--meio) 0 56%, var(--chao) 82%);
+}
+.configurador[data-noite='true'] .palco { --texto: var(--color-papel); --fundo: var(--color-tinta); color: var(--texto); }
+@media (min-width: 64rem) {
+  .configurador[data-noite='true'] { --texto: var(--color-papel); --fundo: var(--color-tinta); }
+  .sobre-palco { color: var(--texto); border-radius: 0.75rem; transition: background-color 0.25s, box-shadow 0.25s; }
+  .configurador[data-perto='true'] .sobre-palco {
+    background-color: color-mix(in srgb, var(--fundo) 90%, transparent);
+    box-shadow: 0 0 0 0.75rem color-mix(in srgb, var(--fundo) 90%, transparent);
+  }
+}
+.titulo-fundo {
+  color: color-mix(in oklab, #cfbfa9, #6a4d39 var(--noite));
+  font-size: min(15svh, calc(150vw / var(--letras)));
+  line-height: 0.95;
+}
+@media (min-width: 64rem) { .titulo-fundo { font-size: min(31svh, calc(132vw / var(--letras))); } }
+
+.acao { min-height: 2.75rem; border-bottom: 2px solid transparent; font-weight: 500; white-space: nowrap; }
+.acao:hover:not(:disabled), .acao[aria-pressed='true'], .acao[aria-expanded='true'] { border-color: currentColor; }
+.acao:disabled { opacity: 0.45; }
+
+.rotulo {
+  pointer-events: none; white-space: nowrap; border-radius: 2px; padding: 0.15rem 0.6rem;
+  background: var(--color-papel); color: var(--color-tinta); font-weight: 600;
+}
+.rotulo-escuro { background: var(--color-tinta); color: var(--color-papel); font-size: 0.9375rem; animation: surgir 0.4s 0.7s both; }
+@keyframes surgir { from { opacity: 0; } }
+
+@media (max-width: 63.99rem) { .rotulo, .rotulo-escuro { font-size: 0.8125rem; padding: 0.05rem 0.4rem; } }
+
+.luz { accent-color: currentColor; width: 7.5rem; height: 2.75rem; }
+.amostra:has(:focus-visible) { outline: 3px solid currentColor; outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

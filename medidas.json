@@ -1,0 +1,69 @@
+{
+  "unidade": "mm",
+  "escrivaninha": {
+    "largura": null,
+    "altura": null,
+    "profundidade": null,
+    "profundidade_topo": null,
+    "altura_escrita": null,
+    "espessura_chapa": null,
+    "espessura_fundo": null,
+    "altura_pes": null,
+    "folga": null
+  },
+  "aparador_esteira": {
+    "largura": null,
+    "altura": null,
+    "profundidade": null,
+    "raio_curva": null,
+    "largura_ripa": null,
+    "espessura_tampo": null,
+    "espessura_chapa": null,
+    "altura_pes": null,
+    "folga": null,
+    "gavetas": null
+  },
+  "mesa_extensivel": {
+    "largura": null,
+    "altura": null,
+    "profundidade": null,
+    "extensao": null,
+    "espessura_tampo": null,
+    "espessura_folha": null
+  },
+  "guarda_roupa_abrir": {
+    "largura": null,
+    "altura": null,
+    "profundidade": null,
+    "espessura_chapa": null,
+    "espessura_fundo": null,
+    "altura_rodape": null,
+    "folga": null,
+    "abertura_graus": null,
+    "gavetas": null,
+    "altura_gaveta": null
+  },
+  "guarda_roupa_correr": {
+    "largura": null,
+    "altura": null,
+    "profundidade": null,
+    "espessura_chapa": null,
+    "espessura_fundo": null,
+    "altura_rodape": null,
+    "folga": null,
+    "transpasse": null,
+    "gavetas": null,
+    "altura_gaveta": null
+  },
+  "comoda": {
+    "largura": null,
+    "altura": null,
+    "profundidade": null,
+    "espessura_chapa": null,
+    "espessura_fundo": null,
+    "altura_pes": null,
+    "folga": null,
+    "colunas": null,
+    "linhas": null
+  }
+}

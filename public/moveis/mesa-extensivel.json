@@ -1,0 +1,403 @@
+{
+  "id": "mesa-extensivel",
+  "nome": "Mesa extensível",
+  "titulo_fundo": "Extensível",
+  "categoria": "Mesas",
+  "ordem": 3,
+  "descricao": "Os tampos se afastam e a folha guardada se desdobra e sobe sozinha. Cavaletes travados por espiga e cunha.",
+  "modelo": "modelos/mesa-extensivel.glb",
+  "dimensoes": {
+    "largura": 1.6,
+    "altura": 0.76,
+    "profundidade": 0.95
+  },
+  "medidas": [
+    {
+      "nome": "Largura",
+      "valor": 1600,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Altura",
+      "valor": 760,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Profundidade",
+      "valor": 950,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Extensão ao abrir",
+      "valor": 500,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Espessura do tampo",
+      "valor": 28,
+      "unidade": "mm",
+      "origem": "estimativa"
+    },
+    {
+      "nome": "Espessura da folha",
+      "valor": 22,
+      "unidade": "mm",
+      "origem": "estimativa"
+    }
+  ],
+  "camera": {
+    "azimute": [
+      -170,
+      170
+    ],
+    "polar": [
+      25,
+      90
+    ],
+    "inicio": [
+      28,
+      68
+    ]
+  },
+  "pecas": [
+    {
+      "no": "tampo_dir",
+      "movimento": "deslizar",
+      "eixo": [
+        1,
+        0,
+        0
+      ],
+      "limites": {
+        "fechado": 0,
+        "aberto": 0.25
+      },
+      "intervalo": [
+        0,
+        0.4
+      ],
+      "nome": "Extensão",
+      "duracao": 3.4,
+      "acompanha": [
+        {
+          "no": "tampo_esq",
+          "movimento": "deslizar",
+          "eixo": [
+            1,
+            0,
+            0
+          ],
+          "limites": {
+            "fechado": 0,
+            "aberto": -0.25
+          },
+          "intervalo": [
+            0,
+            0.4
+          ]
+        },
+        {
+          "no": "folha_dobra",
+          "movimento": "girar",
+          "eixo": [
+            0,
+            0,
+            1
+          ],
+          "limites": {
+            "fechado": 0,
+            "aberto": -180
+          },
+          "intervalo": [
+            0.4,
+            0.78
+          ]
+        },
+        {
+          "no": "folha",
+          "movimento": "deslizar",
+          "eixo": [
+            0,
+            1,
+            0
+          ],
+          "limites": {
+            "fechado": 0,
+            "aberto": 0.058
+          },
+          "intervalo": [
+            0.76,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "desmontagem": [
+    {
+      "no": "longarinas",
+      "desloca": [
+        0,
+        0.12,
+        0
+      ],
+      "rotulo": "Longarinas"
+    },
+    {
+      "no": "cavalete_esq",
+      "desloca": [
+        -0.32,
+        0,
+        0
+      ],
+      "rotulo": "Cavalete"
+    },
+    {
+      "no": "cavalete_dir",
+      "desloca": [
+        0.32,
+        0,
+        0
+      ]
+    },
+    {
+      "no": "travessao",
+      "desloca": [
+        0,
+        0,
+        0
+      ],
+      "rotulo": "Espiga com cunha"
+    },
+    {
+      "no": "tampo_dir",
+      "desloca": [
+        0.18,
+        0.42,
+        0
+      ],
+      "rotulo": "Tampo, 28 mm"
+    },
+    {
+      "no": "tampo_esq",
+      "desloca": [
+        -0.18,
+        0.42,
+        0
+      ]
+    },
+    {
+      "no": "folha",
+      "desloca": [
+        0,
+        0.24,
+        0
+      ],
+      "rotulo": "Folha borboleta"
+    }
+  ],
+  "materiais": [
+    {
+      "id": "tampo",
+      "nome": "Tampo",
+      "alvos": [
+        "mat_frente"
+      ],
+      "padrao": "carvalho",
+      "opcoes": [
+        {
+          "id": "carvalho",
+          "nome": "Carvalho",
+          "grupo": "Madeira",
+          "amostra": "#c4a171",
+          "amostra_imagem": "materiais/carvalho.webp",
+          "tipo": "original"
+        },
+        {
+          "id": "nogueira",
+          "nome": "Nogueira",
+          "grupo": "Madeira",
+          "amostra": "#74503a",
+          "amostra_imagem": "materiais/nogueira.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/nogueira.glb"
+        },
+        {
+          "id": "freijo",
+          "nome": "Freijó",
+          "grupo": "Madeira",
+          "amostra": "#a67a4c",
+          "amostra_imagem": "materiais/freijo.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/freijo.glb"
+        },
+        {
+          "id": "cinza",
+          "nome": "Carvalho cinza",
+          "grupo": "Madeira",
+          "amostra": "#a19b90",
+          "amostra_imagem": "materiais/cinza.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/cinza.glb"
+        },
+        {
+          "id": "laca-branco",
+          "nome": "Branco",
+          "grupo": "Laca fosca",
+          "amostra": "#eeeeea",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#eeeeea"
+        },
+        {
+          "id": "laca-areia",
+          "nome": "Areia",
+          "grupo": "Laca fosca",
+          "amostra": "#cbbfae",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#cbbfae"
+        },
+        {
+          "id": "laca-musgo",
+          "nome": "Musgo",
+          "grupo": "Laca fosca",
+          "amostra": "#5f6b4f",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#5f6b4f"
+        },
+        {
+          "id": "laca-petroleo",
+          "nome": "Petróleo",
+          "grupo": "Laca fosca",
+          "amostra": "#27474e",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#27474e"
+        },
+        {
+          "id": "laca-vinho",
+          "nome": "Vinho",
+          "grupo": "Laca fosca",
+          "amostra": "#6a2c3a",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#6a2c3a"
+        },
+        {
+          "id": "laca-grafite",
+          "nome": "Grafite",
+          "grupo": "Laca fosca",
+          "amostra": "#3b3d40",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#3b3d40"
+        }
+      ]
+    },
+    {
+      "id": "corpo",
+      "nome": "Base",
+      "alvos": [
+        "mat_corpo"
+      ],
+      "padrao": "carvalho",
+      "opcoes": [
+        {
+          "id": "carvalho",
+          "nome": "Carvalho",
+          "grupo": "Madeira",
+          "amostra": "#c4a171",
+          "amostra_imagem": "materiais/carvalho.webp",
+          "tipo": "original"
+        },
+        {
+          "id": "nogueira",
+          "nome": "Nogueira",
+          "grupo": "Madeira",
+          "amostra": "#74503a",
+          "amostra_imagem": "materiais/nogueira.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/nogueira.glb"
+        },
+        {
+          "id": "freijo",
+          "nome": "Freijó",
+          "grupo": "Madeira",
+          "amostra": "#a67a4c",
+          "amostra_imagem": "materiais/freijo.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/freijo.glb"
+        },
+        {
+          "id": "cinza",
+          "nome": "Carvalho cinza",
+          "grupo": "Madeira",
+          "amostra": "#a19b90",
+          "amostra_imagem": "materiais/cinza.webp",
+          "tipo": "glb",
+          "arquivo": "materiais/cinza.glb"
+        },
+        {
+          "id": "laca-branco",
+          "nome": "Branco",
+          "grupo": "Laca fosca",
+          "amostra": "#eeeeea",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#eeeeea"
+        },
+        {
+          "id": "laca-areia",
+          "nome": "Areia",
+          "grupo": "Laca fosca",
+          "amostra": "#cbbfae",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#cbbfae"
+        },
+        {
+          "id": "laca-musgo",
+          "nome": "Musgo",
+          "grupo": "Laca fosca",
+          "amostra": "#5f6b4f",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#5f6b4f"
+        },
+        {
+          "id": "laca-petroleo",
+          "nome": "Petróleo",
+          "grupo": "Laca fosca",
+          "amostra": "#27474e",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#27474e"
+        },
+        {
+          "id": "laca-vinho",
+          "nome": "Vinho",
+          "grupo": "Laca fosca",
+          "amostra": "#6a2c3a",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#6a2c3a"
+        },
+        {
+          "id": "laca-grafite",
+          "nome": "Grafite",
+          "grupo": "Laca fosca",
+          "amostra": "#3b3d40",
+          "tipo": "glb",
+          "arquivo": "materiais/laca.glb",
+          "cor": "#3b3d40"
+        }
+      ]
+    }
+  ]
+}
